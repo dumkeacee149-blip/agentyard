@@ -4955,5 +4955,80 @@
       "vscode"
     ],
     "addedAt": "2026-11-26"
+  },
+  {
+    "slug": "yarkr",
+    "name": "Yarkr",
+    "type": "mcp-server",
+    "category": "mcp-tooling",
+    "description": "Yarkr's official hosted MCP (OAuth; per-org URL such as api.yarkr.com/functions/v1/api/mcp/o/{org}, listed Nov 28) so Claude Code, Cursor and other agents can search and fetch versioned skills, agents and MCP configs from GitHub-backed arks. Public packages work without sign-in; changes still go through GitHub pull requests.",
+    "url": "https://yarkr.com/docs/connect-over-mcp",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "oauth",
+      "skills",
+      "registry"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "cursor"
+    ],
+    "addedAt": "2026-11-28"
+  },
+  {
+    "slug": "pagerduty-mcp",
+    "name": "PagerDuty MCP",
+    "type": "mcp-server",
+    "category": "observability",
+    "description": "PagerDuty's official hosted MCP at mcp.pagerduty.com (OAuth 2.1 / CIMD; EU endpoint available; GA Nov 23) so Claude Code, Codex, Cursor and VS Code can list and triage incidents, check who is on call, and work with services and escalation policies. Access is plan-dependent; the older local pagerduty-mcp-server is deprecated.",
+    "url": "https://docs.pagerduty.com/ai-automation/advance/pagerduty-mcp-server",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "oauth",
+      "incidents",
+      "sre"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor",
+      "vscode"
+    ],
+    "addedAt": "2026-11-23"
+  },
+  {
+    "slug": "sessiongraph",
+    "name": "SessionGraph",
+    "type": "agent-tool",
+    "category": "agent-infra",
+    "description": "Local-first desktop app (Show HN Nov 27) that indexes coding-agent history from Claude Code, Codex, Cursor, Gemini CLI, OpenClaw, Hermes and many other harnesses, visualizes sessions in a graph, and exposes a local MCP search tool plus REST API. History stays on your machine; no account required.",
+    "url": "https://sessiongraph.ai/",
+    "repoUrl": "https://github.com/arvindell/sessiongraph",
+    "githubStars": 73,
+    "tags": [
+      "open-source",
+      "local",
+      "sessions",
+      "visualization"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor",
+      "gemini-cli",
+      "opencode",
+      "openclaw",
+      "hermes"
+    ],
+    "addedAt": "2026-11-27"
   }
 ]
