@@ -5030,5 +5030,58 @@
       "hermes"
     ],
     "addedAt": "2026-11-27"
+  },
+  {
+    "slug": "viddo-mcp",
+    "name": "Viddo MCP",
+    "type": "mcp-server",
+    "category": "design",
+    "description": "Viddo's official hosted MCP at mcp.viddo.ai (OAuth; launched Nov 30) so Claude, Claude Code, Cursor, Gemini, Codex and ChatGPT can generate video, image and audio across 40+ models on the user's credits, with a cost estimate before anything is billed.",
+    "url": "https://viddo.ai/mcp",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "oauth",
+      "video",
+      "image",
+      "audio"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor",
+      "vscode",
+      "gemini-cli"
+    ],
+    "addedAt": "2026-11-30"
+  },
+  {
+    "slug": "goodbarber-mcp",
+    "name": "GoodBarber MCP",
+    "type": "mcp-server",
+    "category": "productivity",
+    "description": "GoodBarber's official hosted MCP v2 at mcp.goodbarber.dev/v2/mcp (OAuth; open to every app as of Nov 30) so Claude, Claude Code, Cursor, Codex and Gemini CLI can edit an app's design, content, shop and notifications in chat, with preview/undo before publish.",
+    "url": "https://www.goodbarber.com/developers/",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "oauth",
+      "no-code",
+      "mobile"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor",
+      "vscode",
+      "gemini-cli"
+    ],
+    "addedAt": "2026-11-30"
   }
 ]
