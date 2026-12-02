@@ -5083,5 +5083,93 @@
       "gemini-cli"
     ],
     "addedAt": "2026-11-30"
+  },
+  {
+    "slug": "fivetran-mcp",
+    "name": "Fivetran MCP",
+    "type": "mcp-server",
+    "category": "databases",
+    "description": "Fivetran's official hosted remote MCP at api.fivetran.com/mcp (OAuth; public preview as of Dec 1, free on every plan including trials) so Claude, Claude Code, Cursor, Codex and VS Code can create connections, monitor syncs and trigger pipeline runs. An account admin must enable it first; a local MCP remains available for API-key automation.",
+    "url": "https://fivetran.com/docs/mcp-server",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "oauth",
+      "etl"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor",
+      "vscode"
+    ],
+    "addedAt": "2026-12-01"
+  },
+  {
+    "slug": "arduino-cloud-mcp",
+    "name": "Arduino Cloud MCP",
+    "type": "mcp-server",
+    "category": "cloud",
+    "description": "Arduino's official hosted Cloud MCP at api2.arduino.cc/mcp (OAuth; public preview as of Dec 1) so Claude Code, Codex and other remote MCP clients can configure IoT Things, dashboards, devices and sensor data in an Arduino Cloud account. The agent prepares Cloud configuration; you still flash firmware to the hardware yourself.",
+    "url": "https://docs.arduino.cc/arduino-cloud/developer-tools/mcp-installation",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "oauth",
+      "iot"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex"
+    ],
+    "addedAt": "2026-12-01"
+  },
+  {
+    "slug": "aws-context",
+    "name": "AWS Context",
+    "type": "mcp-server",
+    "category": "memory",
+    "description": "AWS Context, generally available as of Dec 1, builds a governed context graph over your data and documents and exposes a hosted MCP at context-mcp.<region>.api.aws/mcp so Claude Code, Kiro and other agents can search, traverse and query shared business knowledge. GA in us-east-1, us-west-2 and eu-west-1; creating and storing graphs for eligible first-party AWS data sources has no extra charge.",
+    "url": "https://aws.amazon.com/data/context",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "aws",
+      "knowledge-graph"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code"
+    ],
+    "addedAt": "2026-12-01"
+  },
+  {
+    "slug": "ngrok-mcp-gateway",
+    "name": "ngrok MCP Gateway",
+    "type": "mcp-server",
+    "category": "mcp-tooling",
+    "description": "ngrok's official MCP Gateway (launched Dec 1) at mcp.ngrok.ai sits in front of your MCP servers: agents use one URL and the same AI Gateway access key, with per-key tool allowlists, upstream credentials kept on the gateway, optional tool search, and every call recorded in Activity. Available on every AI Gateway account; distinct from the existing ngrok MCP for managing tunnels.",
+    "url": "https://ngrok.com/changelog/ai-gateway-mcp-gateway",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "gateway",
+      "devops"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code"
+    ],
+    "addedAt": "2026-12-01"
   }
 ]
