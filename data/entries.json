@@ -5171,5 +5171,50 @@
       "claude-code"
     ],
     "addedAt": "2026-12-01"
+  },
+  {
+    "slug": "nightshift",
+    "name": "Nightshift",
+    "type": "agent-tool",
+    "category": "workflows",
+    "description": "Local-first MIT plugin for Claude Code, Codex and Cursor that turns an approved plan into a durable punch list, runs one item at a time with budgets and a clock-out gate, and leaves per-item receipts with evidence, cost and open work. No separate server or API key; install from the GitHub marketplace.",
+    "url": "https://nightshift.orwamahmoud.com",
+    "repoUrl": "https://github.com/orwa-mahmoud/nightshift",
+    "githubStars": 634,
+    "tags": [
+      "planning",
+      "autonomous-agents",
+      "plugin",
+      "local-first"
+    ],
+    "worksWith": [
+      "claude-code",
+      "codex",
+      "cursor"
+    ],
+    "addedAt": "2026-12-03"
+  },
+  {
+    "slug": "proxyempire-mcp",
+    "name": "ProxyEmpire MCP",
+    "type": "mcp-server",
+    "category": "agent-infra",
+    "description": "ProxyEmpire's official hosted MCP at panel.proxyempire.io/mcp (OAuth in Claude, ChatGPT and Cursor; a personal access token for Claude Code; launched Dec 2, free on every plan and read-only). Agents can check bandwidth and live coverage, generate up to 100 proxy strings, and diagnose 407 errors via 13 tools.",
+    "url": "https://proxyempire.io/mcp-server/",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "oauth",
+      "proxies",
+      "read-only"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "cursor"
+    ],
+    "addedAt": "2026-12-02"
   }
 ]
