@@ -5216,5 +5216,53 @@
       "cursor"
     ],
     "addedAt": "2026-12-02"
+  },
+  {
+    "slug": "siteground-mcp",
+    "name": "SiteGround MCP",
+    "type": "mcp-server",
+    "category": "cloud",
+    "description": "SiteGround's official hosted MCP at client-api.siteground.com/mcp (launched Dec 3, included with the account) so Claude Code, Cursor, Codex and Gemini CLI can deploy, update, debug and roll back Node.js apps. Sign in or use an Access Key; owners only for now.",
+    "url": "https://www.siteground.com/kb/what-is-siteground-mcp",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "nodejs",
+      "hosting",
+      "deploy"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor",
+      "vscode",
+      "gemini-cli"
+    ],
+    "addedAt": "2026-12-04"
+  },
+  {
+    "slug": "actual-ai",
+    "name": "Actual.AI Plugin",
+    "type": "agent-tool",
+    "category": "workflows",
+    "description": "Free MIT plugin and CLI for Claude Code and Codex that checks an agent's plans and diffs against architecture-decision rules in the repo, then sends conflicting work back before you approve it. No account required; install from the GitHub marketplace.",
+    "url": "https://docs.actual.ai",
+    "repoUrl": "https://github.com/actual-software/actual-plugin",
+    "githubStars": 42,
+    "tags": [
+      "plugin",
+      "adr",
+      "architecture",
+      "claude-code",
+      "codex"
+    ],
+    "worksWith": [
+      "claude-code",
+      "codex"
+    ],
+    "addedAt": "2026-12-04"
   }
 ]
