@@ -5264,5 +5264,73 @@
       "codex"
     ],
     "addedAt": "2026-12-04"
+  },
+  {
+    "slug": "kray",
+    "name": "kray",
+    "type": "agent-tool",
+    "category": "cloud",
+    "description": "Groundcover's open-source Apache 2.0 read-only Kubernetes CLI and local MCP (kray serve) for Claude Code, Cursor and Codex. It surfaces likely causes first, redacts secret values, and blocks mutating commands; agents can also use it from the shell in place of kubectl get, describe, logs, events and top.",
+    "url": "https://www.groundcover.com/blog/introducing-kray-a-k8s-cli-for-ai-agents",
+    "repoUrl": "https://github.com/groundcover-com/kray",
+    "githubStars": 1,
+    "tags": [
+      "kubernetes",
+      "cli",
+      "mcp",
+      "read-only",
+      "open-source"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor"
+    ],
+    "addedAt": "2026-12-07"
+  },
+  {
+    "slug": "pockethost-mcp",
+    "name": "PocketHost MCP",
+    "type": "mcp-server",
+    "category": "cloud",
+    "description": "PocketHost's official hosted MCP at mcp.pockethost.io/mcp (launched Dec 5) so any MCP client can list, create, copy, power and configure PocketBase instances after you sign in and grant access (full, instances, instances:read, or account). Secret values stay hidden; deleting an instance requires its subdomain as confirmation.",
+    "url": "https://pockethost.io/blog/mcp-server",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "oauth",
+      "pocketbase",
+      "hosting"
+    ],
+    "worksWith": [
+      "any-mcp"
+    ],
+    "addedAt": "2026-12-07"
+  },
+  {
+    "slug": "fern-mcp-generator",
+    "name": "Fern MCP Generator",
+    "type": "agent-tool",
+    "category": "mcp-tooling",
+    "description": "Fern's generally available MCP generator (as of Dec 3): one fern generate turns an OpenAPI spec into a hosted MCP server on your fernmcp.dev subdomain or custom domain, with toolsets, schema trimming and analytics, for Claude Code, Cursor, VS Code and other MCP clients.",
+    "url": "https://buildwithfern.com/post/mcp-generator",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "openapi",
+      "hosted",
+      "generator"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "cursor",
+      "vscode"
+    ],
+    "addedAt": "2026-12-07"
   }
 ]
