@@ -5332,5 +5332,78 @@
       "vscode"
     ],
     "addedAt": "2026-12-07"
+  },
+  {
+    "slug": "ultralytics-mcp",
+    "name": "Ultralytics MCP",
+    "type": "mcp-server",
+    "category": "cloud",
+    "description": "Ultralytics' official hosted MCP at platform.ultralytics.com/mcp (Streamable HTTP + OAuth; docs/blog Dec 7) so Claude, ChatGPT, Codex, Cursor, VS Code and Gemini CLI can inspect projects and datasets, label data, train, export and deploy Ultralytics YOLO models with only the permissions you grant at sign-in.",
+    "url": "https://www.ultralytics.com/blog/mcp-server-claude-ultralytics",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "oauth",
+      "computer-vision",
+      "yolo"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor",
+      "vscode",
+      "gemini-cli"
+    ],
+    "addedAt": "2026-12-08"
+  },
+  {
+    "slug": "medusa-docs-mcp",
+    "name": "Medusa Docs MCP",
+    "type": "mcp-server",
+    "category": "dev-tools",
+    "description": "Medusa's free public Docs MCP at docs.medusajs.com/mcp (announced Dec 7; no account or auth) so Claude Code, Cursor, Codex, VS Code and other MCP clients can search current Medusa docs and pull curated upgrade, custom-data, payment, fulfillment and migration guides instead of mixing v1/v2 APIs.",
+    "url": "https://medusajs.com/blog/announcing-public-free-docs-mcp",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "docs",
+      "ecommerce",
+      "free"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor",
+      "vscode"
+    ],
+    "addedAt": "2026-12-08"
+  },
+  {
+    "slug": "projectmanager-mcp",
+    "name": "ProjectManager MCP",
+    "type": "mcp-server",
+    "category": "productivity",
+    "description": "ProjectManager's official remote MCP at api.projectmanager.com/api/mcp (announced Dec 7; Streamable HTTP + Bearer API key) so Claude, ChatGPT, Copilot, Cursor and other MCP clients can read and update live projects, tasks, workload, comments and costs.",
+    "url": "https://www.projectmanager.com/blog/mcp-server",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "project-management",
+      "api-key"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "cursor"
+    ],
+    "addedAt": "2026-12-08"
   }
 ]
