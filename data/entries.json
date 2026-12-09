@@ -5405,5 +5405,52 @@
       "cursor"
     ],
     "addedAt": "2026-12-08"
+  },
+  {
+    "slug": "orka-mcp",
+    "name": "Orka MCP",
+    "type": "mcp-server",
+    "category": "agent-infra",
+    "description": "MacStadium's official Orka MCP (announced Dec 9; opt-in per hosted cluster, Orka 3.6.4+) gives Claude Code, Cursor and other MCP clients five tools to deploy, inspect, snapshot and delete their own macOS build/test VMs under a per-agent service-account token.",
+    "url": "https://macstadium.com/blog/give-your-agents-a-mac-not-the-keys-to-the-cluster",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "macos",
+      "virtual-machines",
+      "ci",
+      "service-account"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "cursor"
+    ],
+    "addedAt": "2026-12-09"
+  },
+  {
+    "slug": "unmeshed-mcp",
+    "name": "Unmeshed MCP",
+    "type": "mcp-server",
+    "category": "workflows",
+    "description": "Unmeshed's official MCP (launched Dec 8; npx @unmeshed/unmeshed-mcp, Apache-2.0) lets Claude, ChatGPT, Cursor, Gemini, Claude Code and Codex build, run and schedule workflows from a plain-language prompt, with readonly, authoring or full access profiles.",
+    "url": "https://dev.to/unmeshed/prompt-in-workflow-out-build-workflows-by-asking-your-ai-assistant-2a49",
+    "repoUrl": "https://github.com/unmeshed/unmeshed-mcp-server",
+    "githubStars": 0,
+    "tags": [
+      "official",
+      "workflow-orchestration",
+      "automation",
+      "open-source"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor",
+      "gemini-cli"
+    ],
+    "addedAt": "2026-12-09"
   }
 ]
