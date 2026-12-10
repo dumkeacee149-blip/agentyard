@@ -5522,5 +5522,28 @@
       "codex"
     ],
     "addedAt": "2026-12-10"
+  },
+  {
+    "slug": "staticbox",
+    "name": "StaticBox",
+    "type": "mcp-server",
+    "category": "browser",
+    "description": "Hosted Chrome for staging checks. Coding agents can inspect an authorized staging page, retain tabs across sessions and share the live browser with its owner.",
+    "url": "https://staticbox.co/staging?ref=agentyard_browser",
+    "repoUrl": "https://github.com/staticbox-co/staticbox",
+    "githubStars": 0,
+    "tags": [
+      "chrome",
+      "browser-testing",
+      "staging",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor"
+    ],
+    "addedAt": "2026-12-10"
   }
 ]
