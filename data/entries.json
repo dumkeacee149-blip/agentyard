@@ -5452,5 +5452,75 @@
       "gemini-cli"
     ],
     "addedAt": "2026-12-09"
+  },
+  {
+    "slug": "ui-harness",
+    "name": "ui-harness",
+    "type": "mcp-server",
+    "category": "browser",
+    "description": "browser-use's open-source MIT ui-harness (repo created Dec 8; Go successor to browser-harness) is an MCP server so Claude Code, Codex and Cursor can drive the user's logged-in Chrome and native Mac apps.",
+    "url": "https://github.com/browser-use/ui-harness",
+    "repoUrl": "https://github.com/browser-use/ui-harness",
+    "githubStars": 74,
+    "tags": [
+      "open-source",
+      "browser",
+      "computer-use",
+      "macos",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor"
+    ],
+    "addedAt": "2026-12-10"
+  },
+  {
+    "slug": "mastra-platform-mcp",
+    "name": "Mastra Platform MCP",
+    "type": "mcp-server",
+    "category": "agent-infra",
+    "description": "Mastra's official Platform MCP at platform.mastra.ai/v1/mcp (announced Dec 9) lets Claude Code, Codex and other MCP clients sign in and check deploys, set environment variables, query traces and manage org members.",
+    "url": "https://mastra.ai/blog/introducing-mastra-platform-mcp",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "deploys",
+      "traces",
+      "mastra"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex"
+    ],
+    "addedAt": "2026-12-10"
+  },
+  {
+    "slug": "trail",
+    "name": "Trail",
+    "type": "mcp-server",
+    "category": "dev-tools",
+    "description": "Trail (repo created Dec 9; Apache-2.0 Mac app, CLI and MCP) lets Claude Code and Codex see, drive and inspect iOS Simulators, Android emulators and real phones, including VoiceOver and TalkBack.",
+    "url": "https://github.com/ailtonvivaz/trail",
+    "repoUrl": "https://github.com/ailtonvivaz/trail",
+    "githubStars": 17,
+    "tags": [
+      "open-source",
+      "mobile",
+      "ios",
+      "android",
+      "simulator"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex"
+    ],
+    "addedAt": "2026-12-10"
   }
 ]
