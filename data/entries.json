@@ -5522,5 +5522,74 @@
       "codex"
     ],
     "addedAt": "2026-12-10"
+  },
+  {
+    "slug": "argos-storybook-mcp",
+    "name": "Argos Storybook MCP",
+    "type": "mcp-server",
+    "category": "design",
+    "description": "Argos (announced Dec 9) serves a Storybook MCP at /mcp on every Storybook it deploys, so Claude Code, Codex and other MCP clients can read your components, props and stories from the components manifest before writing UI.",
+    "url": "https://argos-ci.com/changelog/2026-12-09-storybook-mcp",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "storybook",
+      "design-system",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex"
+    ],
+    "addedAt": "2026-12-11"
+  },
+  {
+    "slug": "maiyulao-cad",
+    "name": "Maiyulao CAD",
+    "type": "mcp-server",
+    "category": "dev-tools",
+    "description": "Maiyulao CAD (repo created Dec 9; MIT, pure Rust) is a DWG/DXF engine and MCP server plus CLI that lets Claude Code, Cursor and Codex view CAD drawings, build BOMs, review drawings and export PDF/SVG without AutoCAD.",
+    "url": "https://github.com/daugf2527/maiyulao-cad",
+    "repoUrl": "https://github.com/daugf2527/maiyulao-cad",
+    "githubStars": 37,
+    "tags": [
+      "open-source",
+      "cad",
+      "dwg",
+      "dxf",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "cursor",
+      "codex"
+    ],
+    "addedAt": "2026-12-11"
+  },
+  {
+    "slug": "realagent",
+    "name": "realagent (Real Cloud Android)",
+    "type": "mcp-server",
+    "category": "dev-tools",
+    "description": "realagent (repo created Dec 9; Apache-2.0), the open-sourced core of Real Cloud Android runtime, is a local MCP server that lets Claude Code drive a real Android phone over adb: open apps, read the screen, tap, swipe and type.",
+    "url": "https://github.com/acgfbr/realcloud-android",
+    "repoUrl": "https://github.com/acgfbr/realcloud-android",
+    "githubStars": 8,
+    "tags": [
+      "open-source",
+      "mobile",
+      "android",
+      "adb",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code"
+    ],
+    "addedAt": "2026-12-11"
   }
 ]
