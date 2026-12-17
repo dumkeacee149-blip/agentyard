@@ -5797,5 +5797,32 @@
       "opencode"
     ],
     "addedAt": "2026-12-17"
+  },
+  {
+    "slug": "health-vietnam-mcp",
+    "name": "Health Vietnam MCP",
+    "type": "mcp-server",
+    "category": "search",
+    "description": "Zero-auth remote MCP server and 5 SKILL.md packs providing multilingual medical guides across 15 languages, ICD-10/WHO ATC hubs, and 41 clinical/nutrition calculators (educational, CC BY 4.0).",
+    "url": "https://healthvietnam.com/en/tools",
+    "repoUrl": "https://github.com/healthvietnam/healthvietnam.com",
+    "githubStars": null,
+    "tags": [
+      "healthcare",
+      "medical-guides",
+      "clinical-calculators",
+      "multilingual",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor",
+      "vscode",
+      "windsurf",
+      "gemini-cli"
+    ],
+    "addedAt": "2026-12-17"
   }
 ]
