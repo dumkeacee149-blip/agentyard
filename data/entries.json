@@ -5957,5 +5957,28 @@
       "cursor"
     ],
     "addedAt": "2026-12-22"
+  },
+  {
+    "slug": "things-mcp",
+    "name": "Things MCP",
+    "type": "mcp-server",
+    "category": "productivity",
+    "description": "Cultured Code added MCP to Things 3.26 on Dec 22 as a public beta. A local Mac server lets Claude Code, Codex, Claude and ChatGPT read, create and reorganize to-dos and projects; a cloud server lets ChatGPT, Claude and Grok add items remotely.",
+    "url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "beta",
+      "tasks",
+      "todo",
+      "things"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex"
+    ],
+    "addedAt": "2026-12-23"
   }
 ]
