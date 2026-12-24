@@ -5980,5 +5980,28 @@
       "codex"
     ],
     "addedAt": "2026-12-23"
+  },
+  {
+    "slug": "divi-mcp",
+    "name": "Divi MCP",
+    "type": "mcp-server",
+    "category": "design",
+    "description": "Elegant Themes released Divi MCP on Dec 23, free for Divi 5 users. Enabled in the WordPress dashboard, it gives Claude Code, Codex, Claude Desktop and other MCP clients 170+ tools to build sites, edit pages and templates, and manage WordPress.",
+    "url": "https://www.elegantthemes.com/blog/theme-releases/mcp",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "divi",
+      "wordpress",
+      "design",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex"
+    ],
+    "addedAt": "2026-12-24"
   }
 ]
