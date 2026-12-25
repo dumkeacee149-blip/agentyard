@@ -6003,5 +6003,30 @@
       "codex"
     ],
     "addedAt": "2026-12-24"
+  },
+  {
+    "slug": "qevio-mcp",
+    "name": "Qevio MCP",
+    "type": "mcp-server",
+    "category": "design",
+    "description": "Qevio's official hosted MCP at qevio.ai/api/mcp (OAuth or a personal key; docs published Dec 24) lets Claude Code, Cursor, Claude and ChatGPT check credits, quote a job, and generate video, images and copy using the user's Qevio credits.",
+    "url": "https://qevio.ai/docs/mcp",
+    "repoUrl": null,
+    "githubStars": null,
+    "tags": [
+      "official",
+      "hosted",
+      "oauth",
+      "video",
+      "image"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "cursor",
+      "vscode",
+      "gemini-cli"
+    ],
+    "addedAt": "2026-12-25"
   }
 ]
