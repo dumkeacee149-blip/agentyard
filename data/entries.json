@@ -6028,5 +6028,57 @@
       "gemini-cli"
     ],
     "addedAt": "2026-12-25"
+  },
+  {
+    "slug": "blood-browser",
+    "name": "Blood Browser",
+    "type": "mcp-server",
+    "category": "browser",
+    "description": "Context.dev open-sourced Blood Browser (MIT, repo created Dec 26). A headless browser in one ~26 MB file with a built-in MCP server, so Claude Code, Codex and Cursor can read pages, take screenshots and automate without Chromium.",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "repoUrl": "https://github.com/context-dot-dev/blood-browser",
+    "githubStars": 3318,
+    "tags": [
+      "open-source",
+      "browser",
+      "headless",
+      "scraping",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor",
+      "vscode"
+    ],
+    "addedAt": "2026-12-28"
+  },
+  {
+    "slug": "phone-cli",
+    "name": "phone-cli",
+    "type": "mcp-server",
+    "category": "browser",
+    "description": "Lusor open-sourced phone-cli (MIT, repo created Dec 26): a CLI and stdio MCP server so Claude Code, Codex, Cursor and Gemini CLI can control real iPhones on iOS 27+ without Xcode, plus Androids and emulators.",
+    "url": "https://github.com/lusor-ai/phone-cli",
+    "repoUrl": "https://github.com/lusor-ai/phone-cli",
+    "githubStars": 47,
+    "tags": [
+      "open-source",
+      "mobile",
+      "ios",
+      "android",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor",
+      "gemini-cli",
+      "openclaw",
+      "hermes"
+    ],
+    "addedAt": "2026-12-28"
   }
 ]
