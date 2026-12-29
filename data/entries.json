@@ -6080,5 +6080,28 @@
       "hermes"
     ],
     "addedAt": "2026-12-28"
+  },
+  {
+    "slug": "assemblium",
+    "name": "Assemblium",
+    "type": "mcp-server",
+    "category": "browser",
+    "description": "Assemblium is an MIT browser written in x86-64 assembly (repo created Dec 27; v0.10.1 released Dec 28). A built-in 10-tool MCP server lets Claude Code, Cursor and Codex fetch pages, take screenshots, click and type without Chromium.",
+    "url": "https://github.com/abedelez/assemblium",
+    "repoUrl": "https://github.com/abedelez/assemblium",
+    "githubStars": 111,
+    "tags": [
+      "open-source",
+      "browser",
+      "assembly",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "codex",
+      "cursor"
+    ],
+    "addedAt": "2026-12-29"
   }
 ]
