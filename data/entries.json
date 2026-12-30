@@ -6103,5 +6103,48 @@
       "cursor"
     ],
     "addedAt": "2026-12-29"
+  },
+  {
+    "slug": "gflow4ai",
+    "name": "GFlow4AI",
+    "type": "agent-tool",
+    "category": "design",
+    "description": "GFlow4AI is an MIT Windows studio (beta 0.5.15, Dec 29) that lets Claude, ChatGPT, Cursor or any MCP/REST agent make images and videos with the user's own Google Flow accounts. Its MCP endpoint has 14 tools.",
+    "url": "https://github.com/andrew-babo/gflow4ai",
+    "repoUrl": "https://github.com/andrew-babo/gflow4ai",
+    "githubStars": 2070,
+    "tags": [
+      "open-source",
+      "design",
+      "image-generation",
+      "video-generation",
+      "mcp"
+    ],
+    "worksWith": [
+      "any-mcp",
+      "claude-code",
+      "cursor"
+    ],
+    "addedAt": "2026-12-30"
+  },
+  {
+    "slug": "bleed",
+    "name": "Bleed",
+    "type": "agent-tool",
+    "category": "design",
+    "description": "Bleed is an MIT browser design tool (created Dec 29; desktop alpha Dec 30) where layout, photo editing, shaders and code share one canvas. Agents can edit the same file through hosted MCP or local bleed mcp.",
+    "url": "https://bleed.build",
+    "repoUrl": "https://github.com/R44VC0RP/bleed",
+    "githubStars": 224,
+    "tags": [
+      "open-source",
+      "design",
+      "mcp",
+      "browser"
+    ],
+    "worksWith": [
+      "any-mcp"
+    ],
+    "addedAt": "2026-12-30"
   }
 ]
