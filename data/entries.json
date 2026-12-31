@@ -6146,5 +6146,27 @@
       "any-mcp"
     ],
     "addedAt": "2026-12-30"
+  },
+  {
+    "slug": "wet-pixels",
+    "name": "Wet Pixels",
+    "type": "agent-tool",
+    "category": "design",
+    "description": "Wet Pixels is an MIT agent skill and Python toolkit (0.2.0 alpha.1, Dec 30) for Claude Code and Codex. It draws, inspects, animates and exports pixel art for any game engine, and in Godot it controls real-time 3D lighting, weather and time of day.",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "repoUrl": "https://github.com/DeadInternetStudios/wet-pixels",
+    "githubStars": 1981,
+    "tags": [
+      "skill",
+      "pixel-art",
+      "game-dev",
+      "open-source",
+      "design"
+    ],
+    "worksWith": [
+      "claude-code",
+      "codex"
+    ],
+    "addedAt": "2026-12-31"
   }
 ]
