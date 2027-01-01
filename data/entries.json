@@ -6168,5 +6168,48 @@
       "codex"
     ],
     "addedAt": "2026-12-31"
+  },
+  {
+    "slug": "bloodlathe",
+    "name": "Bloodlathe",
+    "type": "agent-tool",
+    "category": "design",
+    "description": "Bloodlathe is an MIT Blood-language pipeline (repo created Dec 30; early trial) that Claude Code or Codex runs to turn one picture into a textured, rigged 3D character, creature or prop. It exports a .glb and previews the model in a browser stage.",
+    "url": "https://github.com/Sstobo/bloodlathe",
+    "repoUrl": "https://github.com/Sstobo/bloodlathe",
+    "githubStars": 268,
+    "tags": [
+      "open-source",
+      "design",
+      "3d",
+      "game-dev",
+      "claude-code"
+    ],
+    "worksWith": [
+      "claude-code",
+      "codex"
+    ],
+    "addedAt": "2027-01-01"
+  },
+  {
+    "slug": "unslop-dashboard",
+    "name": "Unslop Dashboard",
+    "type": "agent-tool",
+    "category": "design",
+    "description": "Unslop Dashboard is an MIT Claude skill (repo created Dec 31) that restyles a vibecoded dashboard or admin panel. It fixes spacing, color, icons, type and small charts one layer at a time, and keeps the original names, numbers and dates.",
+    "url": "https://github.com/yasirnoori/unslop-dashboard",
+    "repoUrl": "https://github.com/yasirnoori/unslop-dashboard",
+    "githubStars": 322,
+    "tags": [
+      "skill",
+      "design",
+      "ui",
+      "dashboard",
+      "open-source"
+    ],
+    "worksWith": [
+      "claude-code"
+    ],
+    "addedAt": "2027-01-01"
   }
 ]
